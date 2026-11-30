@@ -41,12 +41,12 @@ Work with an agent to make interactive short films in a **live-action photograph
 
 ## 🚀 Quick start / 快速开始
 
-1. **Recommended: use it with GPT.** In ChatGPT, create a Project or a custom GPT (or just start a chat) and upload `SKILL.md` or `SKILL.en.md` as the instructions or knowledge file. Chinese is `SKILL.md`, English is `SKILL.en.md` — use whichever you prefer. GPT writes the story, the storyboard, and the per-shot prompts, and generates the keyframe images.
+1. **Recommended: use Codex.** Codex is OpenAI's coding agent, and it supports skill folders. Copy this folder into Codex's skills directory (`~/.codex/skills/create-paper-world-videos/`). Codex then uses the skill to write the story, the storyboard, and the per-shot prompts, and generates the keyframe images.
 2. It also works in agent tools that support skill folders. In Cursor, for example, copy this folder to `.cursor/skills/create-paper-world-videos/`.
 3. Start a chat and ask to use the skill, or just describe a live-action hands × paper-cut short. On first use it introduces the style, then offers theme options or builds on your idea.
 4. Feed the generated keyframes and shot prompts into your video model of choice to animate them.
 
-1. **推荐与 GPT 一起使用。** 在 ChatGPT 里创建一个 Project 或自定义 GPT（也可以直接开一个对话），把 `SKILL.md` 或 `SKILL.en.md` 作为说明或知识文件上传。中文是 `SKILL.md`，英文是 `SKILL.en.md`，用你更习惯的那一份即可。GPT 会写故事、分镜和逐镜头提示词，并生成关键帧图片。
+1. **推荐使用 Codex。** Codex 是 OpenAI 的编程 Agent，支持 skill 文件夹。把本文件夹复制到 Codex 的 skills 目录（`~/.codex/skills/create-paper-world-videos/`）。Codex 会用这个技能写故事、分镜和逐镜头提示词，并生成关键帧图片。
 2. 支持 skill 文件夹的 Agent 工具同样可用。例如在 Cursor 里，把本文件夹复制到 `.cursor/skills/create-paper-world-videos/`。
 3. 开始一段对话，让它使用这个技能，或直接描述一支真人的手 × 剪纸短片。第一次使用时，它会先介绍风格，然后给出主题选项，或沿着你的想法展开。
 4. 把生成的关键帧和镜头提示词交给你选用的视频模型，让画面动起来。
