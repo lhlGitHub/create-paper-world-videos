@@ -41,17 +41,15 @@ Work with an agent to make interactive short films in a **live-action photograph
 
 ## 🚀 Quick start / 快速开始
 
-1. Copy this folder into your agent's skills directory, for example:
-   - **Cursor:** `.cursor/skills/create-paper-world-videos/`
-   - **Claude Code** or similar: `~/.claude/skills/create-paper-world-videos/` (or your tool's skills folder)
-2. Agents typically load `SKILL.md` (Chinese) automatically. To use the English instructions, replace `SKILL.md` with the contents of `SKILL.en.md`, or point the agent at `SKILL.en.md`.
-3. Start a chat and ask to use the `create-paper-world-videos` skill — or just describe a live-action × paper-cut short. On first use, the skill introduces the style, then offers theme options or follows your idea.
+1. **Recommended: use it with GPT.** In ChatGPT, create a Project or a custom GPT (or just start a chat) and upload `SKILL.md` or `SKILL.en.md` as the instructions or knowledge file. Chinese is `SKILL.md`, English is `SKILL.en.md` — use whichever you prefer. GPT writes the story, the storyboard, and the per-shot prompts, and generates the keyframe images.
+2. It also works in agent tools that support skill folders. In Cursor, for example, copy this folder to `.cursor/skills/create-paper-world-videos/`.
+3. Start a chat and ask to use the skill, or just describe a live-action hands × paper-cut short. On first use it introduces the style, then offers theme options or builds on your idea.
+4. Feed the generated keyframes and shot prompts into your video model of choice to animate them.
 
-1. 把本文件夹复制到 Agent 的 skills 目录，例如：
-   - **Cursor：** `.cursor/skills/create-paper-world-videos/`
-   - **Claude Code** 或同类工具：`~/.claude/skills/create-paper-world-videos/`，或该工具对应的 skills 目录
-2. Agent 通常会自动加载中文原版 `SKILL.md`。若要使用英文说明，可用 `SKILL.en.md` 的内容替换 `SKILL.md`，或让 Agent 读取 `SKILL.en.md`。
-3. 开始对话，让 Agent 使用 `create-paper-world-videos` 技能（或直接提出真人 × 剪纸短片需求）。首次启用时，技能会介绍风格，然后提供主题选择或沿着你的想法展开。
+1. **推荐与 GPT 一起使用。** 在 ChatGPT 里创建一个 Project 或自定义 GPT（也可以直接开一个对话），把 `SKILL.md` 或 `SKILL.en.md` 作为说明或知识文件上传。中文是 `SKILL.md`，英文是 `SKILL.en.md`，用你更习惯的那一份即可。GPT 会写故事、分镜和逐镜头提示词，并生成关键帧图片。
+2. 支持 skill 文件夹的 Agent 工具同样可用。例如在 Cursor 里，把本文件夹复制到 `.cursor/skills/create-paper-world-videos/`。
+3. 开始一段对话，让它使用这个技能，或直接描述一支真人的手 × 剪纸短片。第一次使用时，它会先介绍风格，然后给出主题选项，或沿着你的想法展开。
+4. 把生成的关键帧和镜头提示词交给你选用的视频模型，让画面动起来。
 
 ## 🎬 Example themes / 示例主题
 
